@@ -6,7 +6,7 @@ Here:
 
    `_vB` -  is AI-assisted (Nah fully generated) — And it took only 2 minutes 😭 (not counting the time I spent creating the prompt).If my internet connection was faster, it might have taken just a few seconds 😭😭😭.
 
-<h2>promt</h2>
+<h2>prompt</h2>
    Create a complete <h4>Library Management System</h4>h4>using Java.
 
 Project Requirements:
